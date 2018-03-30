@@ -1,0 +1,1 @@
+1. [I18N(국제화) 관리 컨벤션](https://github.com/AhKi/oh-my-desk-landing/wiki/I18N-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EA%B4%80%EB%A6%AC-%EC%BB%A8%EB%B2%A4%EC%85%98)
